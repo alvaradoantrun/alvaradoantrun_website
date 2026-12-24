@@ -305,3 +305,8 @@
       .site-nav a { font-size: .775rem; }
     }
   
+/* Evidence image crop positions */
+.evidence-item[href="pictures/SOC-Project-02/01-symantec-alert.png"] { --evidence-position: 70%; }
+.evidence-item[href="pictures/SOC-Project-02/02-onedrive-upload.png"] { --evidence-position: 55%; }
+.evidence-item[href="pictures/SOC-Project-02/03-sysmon-file-creation.png"] { --evidence-position: 80%; }
+.evidence-item[href="pictures/SOC-Project-02/04-sysmon-process-review.png"] { --evidence-position: 22%; }
